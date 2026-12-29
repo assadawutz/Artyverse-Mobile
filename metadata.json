@@ -1,0 +1,6 @@
+{
+  "name": "ARTYVERSE",
+  "description": "Multi-file AI coding studio with live sandbox, NestJS route simulator, automated test runner, WebSocket CRDT collaboration, and GitHub sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

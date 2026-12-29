@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="artyverse_bg">#FF070709</color>
+    <color name="artyverse_surface">#FF101116</color>
+    <color name="artyverse_lime">#FFCCFF00</color>
+    <color name="artyverse_cyan">#FF38BDF8</color>
+</resources>

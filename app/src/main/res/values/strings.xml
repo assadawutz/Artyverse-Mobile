@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">ARTYVERSE</string>
+    <string name="studio_title">ARTYVERSE</string>
+    <string name="studio_subtitle">STUDIO IDE v3.0</string>
+    <string name="tab_chat">CHAT</string>
+    <string name="tab_code">CODE</string>
+    <string name="tab_preview">PREVIEW</string>
+    <string name="tab_inspect">INSPECT</string>
+    <string name="tab_tests">TESTS</string>
+    <string name="tab_git">GIT</string>
+    <string name="cmd_palette">COMMAND PALETTE</string>
+    <string name="pip_peek">PREVIEW PEEK</string>
+    <string name="fix_with_ai">FIX WITH AI</string>
+    <string name="collab_title">COLLABORATION</string>
+    <string name="settings_title">SETTINGS &amp; SECRETS</string>
+    <string name="export_title">EXPORT &amp; BACKUP</string>
+</resources>
